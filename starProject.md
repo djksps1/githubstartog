@@ -1225,7 +1225,6 @@
 - **Description:** DDos-Attack Is A Python script online Attack
 
 ### [hanydd/BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock)
-- **Description:** 一款跳过小电视视频中恰饭片段的浏览器插件，移植自 SponsorBlock。A browser extension to skip sponsored segments in videos, ported from the SponsorBlock
 
 ### [g1879/DrissionPage](https://github.com/g1879/DrissionPage)
 - **Description:** Python based web automation tool. Powerful and elegant.
@@ -1322,7 +1321,7 @@
 ### [lukejian003/image2video](https://github.com/lukejian003/image2video)
 
 ### [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler)
-- **Description:** 该项目已永久停止维护与代码分发，仓库已归档。This repository has been permanently discontinued and archived.
+- **Description:** 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.
 
 ### [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook)
 - **Description:** Programmer's guide about how to cook at home.
