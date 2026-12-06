@@ -428,7 +428,7 @@
 - **Description:** Utility to convert between various subscription format
 
 ### [ZeroTang05/VideoAdGuard](https://github.com/ZeroTang05/VideoAdGuard)
-- **Description:** 哔哩哔哩浏览器插件：基于大语言模型，对B站视频中的植入广告进行检测。一键跳过视频中的植入/口播广告。屏蔽 AI 评论
+- **Description:** 哔哩哔哩 AI 内容检测浏览器插件：基于大语言模型识别视频 AI 文案与评分标注，一键折叠屏蔽疑似 AI 评论
 
 ### [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator)
 - **Description:** Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
@@ -767,7 +767,7 @@
 - **Description:** 基于deepseek 的OCR
 
 ### [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email)
-- **Description:** CloudFlare free temp domain email 免费收发 临时域名邮箱 支持附件 IMAP SMTP TelegramBot
+- **Description:** Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. | 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。
 
 ### [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
 - **Description:** 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
@@ -1184,7 +1184,7 @@
 - **Description:** 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 
 ### [miloira/wxhook](https://github.com/miloira/wxhook)
-- **Description:** Python微信机器人/企业微信机器人，支持微信3.6.0.18、3.9.2.23、3.9.5.81、3.9.10.19、3.9.10.27、3.9.11.17、3.9.12.15、3.9.12.45、3.9.12.51、4.0.1.21、4.0.3.22、4.1.0.34、4.1.2.17、4.1.5.16、4.1.6.14、4.1.6.46、4.1.7.30，4.1.8.27、4.1.8.67、4.1.11.24、4.1.12.26、4.1.12.55、4.1.13.12、4.1.13.65、4.2.1.11版本（微信最新版本），企业微信4.1.0.6011、4.1.22.6014、4.1.33.6009、5.0.0.6008、5.0.3.6005、5.0.11.6018版本。
+- **Description:** 全网功能最全Python微信机器人/企业微信机器人框架，支持微信3.9.2.23、3.9.5.81、3.9.10.19、3.9.10.27、3.9.11.17、3.9.12.15、3.9.12.45、3.9.12.51、4.0.1.21、4.0.3.22、4.1.0.34、4.1.2.17、4.1.5.16、4.1.6.14、4.1.6.46、4.1.7.30，4.1.8.27、4.1.8.67、4.1.11.24、4.1.12.26、4.1.12.55、4.1.13.12、4.1.13.65、4.2.1.11版本（微信最新版本），企业微信4.1.0.6011、4.1.22.6014、4.1.33.6009、5.0.0.6008、5.0.3.6005、5.0.11.6018版本。
 
 ### [lemodragon/Siliconflow2cow](https://github.com/lemodragon/Siliconflow2cow)
 - **Description:** Siliconflow2cow 是一个强大的 chatgpt-on-wechat 插件，允许用户通过简单的命令生成各种风格的图像。该插件支持多种模型，包括文本到图像和图像到图像的转换，为用户提供了丰富的图像生成选项。
