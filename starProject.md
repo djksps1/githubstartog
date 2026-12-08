@@ -132,9 +132,6 @@
 ### [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor)
 - **Description:** 一款轻量级、高度可定制的 Windows桌面和任务栏硬件性能监控工具，支持监测 CPU、GPU、内存、磁盘、网速、FPS 计数、插件扩展及内存清理。A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization.
 
-### [leon7482/SheerID-Tool](https://github.com/leon7482/SheerID-Tool)
-- **Description:** Official front-end UI showcase for the SheerID Auto Verification Tool. Features a responsive design, real-time log display, and a modern user interface.
-
 ### [glidea/banana-prompt-quicker](https://github.com/glidea/banana-prompt-quicker)
 - **Description:** 🍌Awesome Prompts; Nano Banana；Banana Pro; Gemini；AI Studio；Prompt Quickly  数据打标请联系wx glidea123 (数万并发随时狂飙)
 
@@ -1212,7 +1209,7 @@
 ### [yuju520/YujuToolBox](https://github.com/yuju520/YujuToolBox)
 - **Description:** 一个Shell脚本工具箱
 
-### [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste)
+### [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste)
 - **Description:** 🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool
 
 ### [liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop)
