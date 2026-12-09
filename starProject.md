@@ -778,7 +778,7 @@
 ### [ttm533/v2nodes](https://github.com/ttm533/v2nodes)
 - **Description:** 自动获取免费网站的节点信息
 
-### [gurecn/YuyanIme](https://github.com/gurecn/YuyanIme)
+### [gurecn/YuyanIme-android](https://github.com/gurecn/YuyanIme-android)
 - **Description:** 语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法
 
 ### [xchenya/linux.do](https://github.com/xchenya/linux.do)
@@ -1279,7 +1279,7 @@
 - **Description:** 啥也不是
 
 ### [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box)
-- **Description:** ServerBox - high performance server toolbox app & server written in Flutter & Rust.
+- **Description:** ServerBox - high performance server toolbox app(on Desktop/Mobile) & server written in Flutter & Rust.
 
 ### [PhantasmAI/FreeClaude35Assistant](https://github.com/PhantasmAI/FreeClaude35Assistant)
 
