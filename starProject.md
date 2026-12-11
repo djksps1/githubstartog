@@ -1279,7 +1279,7 @@
 - **Description:** 啥也不是
 
 ### [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box)
-- **Description:** ServerBox - high performance server toolbox app(on Desktop/Mobile) & server written in Flutter & Rust.
+- **Description:** ServerBox — Cross-platform server management app & self-hosted Monitor (browser desktop, metrics, SSH/Mosh, Docker, PVE/BMC & AI Agent) in Flutter & Rust.
 
 ### [PhantasmAI/FreeClaude35Assistant](https://github.com/PhantasmAI/FreeClaude35Assistant)
 
@@ -1497,7 +1497,7 @@
 ### [missuo/FreeDuckDuckGo](https://github.com/missuo/FreeDuckDuckGo)
 - **Description:** Use DuckDuckGo for free with GPT-3.5-Turbo.
 
-### [the-yex/wechat-gptbot](https://github.com/the-yex/wechat-gptbot)
+### [EnterXia/wechat-gptbot](https://github.com/EnterXia/wechat-gptbot)
 - **Description:** 微信聊天机器人，支持群聊和私信
 
 ### [sun0225SUN/Awesome-Love-Code](https://github.com/sun0225SUN/Awesome-Love-Code)
