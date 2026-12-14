@@ -89,7 +89,7 @@
 - **Description:** Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 
 ### [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor)
-- **Description:** 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
+- **Description:** 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。商业版请访问 https://mygoofish.com/
 
 ### [redtidev1918/TelePost](https://github.com/redtidev1918/TelePost)
 - **Description:** Telegram 频道投稿、审核与自动化发布平台，支持 Bot、Mini App、多 Bot 和 HTTP API。 | Telegram channel submission, moderation and automated publishing platform with Bot, Mini App, multi-bot and HTTP API support
@@ -1207,7 +1207,7 @@
 - **Description:** 开源SSL证书管理工具；全自动证书申请、更新、续期；通配符证书，泛域名证书申请；证书自动化部署到阿里云、腾讯云、主机、群晖、宝塔；https证书，pfx证书，der证书，TLS证书，nginx证书自动续签自动部署
 
 ### [yuju520/YujuToolBox](https://github.com/yuju520/YujuToolBox)
-- **Description:** 一个Shell脚本工具箱
+- **Description:** 好看、安全、顺手的 Linux 服务器终端工具箱
 
 ### [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste)
 - **Description:** 🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool
