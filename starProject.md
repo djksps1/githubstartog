@@ -440,7 +440,7 @@
 - **Description:** subweb 是基于 subconverter 订阅转换的前端项目,方便用户快速生成各平台的订阅链接.
 
 ### [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)
-- **Description:** AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
+- **Description:** AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
 
 ### [raphael-seo/Versatile-OCR-Program](https://github.com/raphael-seo/Versatile-OCR-Program)
 - **Description:** Multi-modal OCR pipeline optimized for ML training (text, figure, math, tables, diagrams)
@@ -1278,8 +1278,8 @@
 ### [linux-do/override](https://github.com/linux-do/override)
 - **Description:** 啥也不是
 
-### [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box)
-- **Description:** ServerBox — Cross-platform server management app & self-hosted Monitor (browser desktop, metrics, SSH/Mosh, Docker, PVE/BMC & AI Agent) in Flutter & Rust.
+### [lollipopkit/ServerBox](https://github.com/lollipopkit/ServerBox)
+- **Description:** ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.
 
 ### [PhantasmAI/FreeClaude35Assistant](https://github.com/PhantasmAI/FreeClaude35Assistant)
 
