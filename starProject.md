@@ -1546,7 +1546,7 @@
 - **Description:** Drop a Live2D character onto any web page. One function call, zero framework dependencies.
 
 ### [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData)
-- **Description:** Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.
+- **Description:** Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.
 
 ### [soybeanjs/soybean-admin](https://github.com/soybeanjs/soybean-admin)
 - **Description:** A clean, elegant, beautiful and powerful admin template, based on Vue3, Vite7, TypeScript, Pinia, NaiveUI and UnoCSS. 一个清新优雅、高颜值且功能强大的后台管理模板，基于最新的前端技术栈，包括 Vue3, Vite8, TypeScript, Pinia, NaiveUI 和 UnoCSS。
