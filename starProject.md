@@ -89,7 +89,7 @@
 - **Description:** Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 
 ### [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor)
-- **Description:** 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
+- **Description:** 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。商业版请访问 https://mygoofish.com
 
 ### [redtidev1918/TelePost](https://github.com/redtidev1918/TelePost)
 - **Description:** Telegram 频道投稿、审核和自动发布工具 | Telegram toolkit for channel submissions, moderation and automated publishing
@@ -311,7 +311,7 @@
 ### [pavlobu/deskreen](https://github.com/pavlobu/deskreen)
 - **Description:** Deskreen turns any device with a web browser into a secondary screen for your computer. ⭐️ Star to support our work!
 
-### [aurora-develop/aurora](https://github.com/aurora-develop/aurora)
+### [aurora-develop/GPT2api](https://github.com/aurora-develop/GPT2api)
 - **Description:** free chatgpt api
 
 ### [timerring/CloudCheckin](https://github.com/timerring/CloudCheckin)
@@ -1181,7 +1181,7 @@
 - **Description:** 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 
 ### [miloira/wxhook](https://github.com/miloira/wxhook)
-- **Description:** 全网功能最全Python微信机器人/企业微信机器人框架，支持微信3.9.2.23、3.9.5.81、3.9.10.19、3.9.10.27、3.9.11.17、3.9.12.15、3.9.12.45、3.9.12.51、4.0.1.21、4.0.3.22、4.1.0.34、4.1.2.17、4.1.5.16、4.1.6.14、4.1.6.46、4.1.7.30，4.1.8.27、4.1.8.67、4.1.11.24、4.1.12.26、4.1.12.55、4.1.13.12、4.1.13.65、4.2.1.57版本（微信最新版本），企业微信4.1.0.6011、4.1.22.6014、4.1.33.6009、5.0.0.6008、5.0.3.6005、5.0.11.6018版本。
+- **Description:** 🔥全网功能最全 微信机器人 和 企业微信机器人 框架，支持微信3.9.2.23、3.9.5.81、3.9.10.19、3.9.10.27、3.9.11.17、3.9.12.15、3.9.12.45、3.9.12.51、4.0.1.21、4.0.3.22、4.1.0.34、4.1.2.17、4.1.5.16、4.1.6.14、4.1.6.46、4.1.7.30，4.1.8.27、4.1.8.67、4.1.11.24、4.1.12.26、4.1.12.55、4.1.13.12、4.1.13.65、4.2.1.57版本（微信最新版本），企业微信4.1.0.6011、4.1.22.6014、4.1.33.6009、5.0.0.6008、5.0.3.6005、5.0.11.6018版本。
 
 ### [lemodragon/Siliconflow2cow](https://github.com/lemodragon/Siliconflow2cow)
 - **Description:** Siliconflow2cow 是一个强大的 chatgpt-on-wechat 插件，允许用户通过简单的命令生成各种风格的图像。该插件支持多种模型，包括文本到图像和图像到图像的转换，为用户提供了丰富的图像生成选项。
@@ -1493,9 +1493,6 @@
 
 ### [jixserver/free-for-dev](https://github.com/jixserver/free-for-dev)
 - **Description:**  A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev 
-
-### [missuo/FreeDuckDuckGo](https://github.com/missuo/FreeDuckDuckGo)
-- **Description:** Use DuckDuckGo for free with GPT-3.5-Turbo.
 
 ### [EnterXia/wechat-gptbot](https://github.com/EnterXia/wechat-gptbot)
 - **Description:** 微信聊天机器人，支持群聊和私信
