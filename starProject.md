@@ -434,7 +434,7 @@
 - **Description:** A proxy for the xAI API, specifically handling image generation requests and preserving only the parameters supported in the documentation.
 
 ### [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)
-- **Description:** 一分钟搭建影视站，支持Docker等部署方式
+- **Description:** Deploy a self-hosted video streaming site in one minute
 
 ### [stilleshan/subweb](https://github.com/stilleshan/subweb)
 - **Description:** subweb 是基于 subconverter 订阅转换的前端项目,方便用户快速生成各平台的订阅链接.
